@@ -18,3 +18,13 @@ Installation
 
 As usual, unzip to your SPT folder
 
+
+
+SPT version
+
+
+
+Version 3.0.0 is for SPT 5.0 and does not run on older versions. For SPT 4.1 use version 2.0.0, for SPT 4.0
+version 1.0.0. Settings and the config file are the same as in 2.0.0.
+
+The source still builds for SPT 4.1 too; only the SPT 5.0 build is released.
